@@ -1029,18 +1029,19 @@ html, body {
   .floating-tg-btn {
     right: 16px;
     bottom: 20px;
-    width: 52px;
-    height: 52px;
-    padding: 0;
-    justify-content: center;
-    border-radius: 50%;
+    padding: 8px 14px 8px 10px;
+    gap: 8px;
+    border-radius: 100px;
   }
   .floating-tg-btn svg {
-    width: 26px;
-    height: 26px;
+    width: 22px;
+    height: 22px;
   }
-  .floating-tg-label {
-    display: none;
+  .floating-tg-title {
+    font-size: 12.5px;
+  }
+  .floating-tg-sub {
+    font-size: 10px;
   }
 }
 

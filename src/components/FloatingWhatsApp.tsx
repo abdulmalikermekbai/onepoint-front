@@ -38,8 +38,8 @@ export default function FloatingWhatsApp() {
           <span className="floating-tg-dot" />
         </span>
         <span className="floating-tg-label">
-          <span className="floating-tg-title">Бот-подбор</span>
-          <span className="floating-tg-sub">Telegram-бот 24/7</span>
+          <span className="floating-tg-title">Бот-помощник</span>
+          <span className="floating-tg-sub">Подберёт ноутбук 24/7</span>
         </span>
       </a>
     </>

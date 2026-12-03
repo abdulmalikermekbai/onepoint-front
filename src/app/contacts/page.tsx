@@ -103,6 +103,18 @@ export default function ContactsPage() {
                     <div style={{ fontSize: 13, color: "var(--text-muted)", marginTop: 4 }}>Быстрый ответ в мессенджере</div>
                   </div>
                 </a>
+                <a href="https://t.me/onepointkzbot" target="_blank" rel="noopener noreferrer" className="contact-card">
+                  <div className="contact-icon" style={{ background: "rgba(42, 171, 238, 0.12)" }}>
+                    <svg viewBox="0 0 24 24" fill="#229ED9" width="26" height="26">
+                      <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-2.04 9.617c-.15.698-.551.868-1.116.54l-3.085-2.272-1.488 1.433c-.165.164-.303.302-.62.302l.22-3.148 5.713-5.16c.248-.22-.054-.343-.385-.123L7.24 14.613l-3.037-.95c-.66-.207-.672-.66.138-.977l11.865-4.572c.55-.2 1.032.134.856.955z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div style={{ fontWeight: 700, fontSize: 15, marginBottom: 4, color: "var(--text-muted)" }}>Telegram-бот подбора</div>
+                    <div style={{ fontSize: 20, fontWeight: 800 }}>@onepointkzbot</div>
+                    <div style={{ fontSize: 13, color: "#229ED9", marginTop: 4, fontWeight: 700 }}>Поможет выбрать ноутбук 24/7</div>
+                  </div>
+                </a>
                 <a href="https://www.instagram.com/onepoint.kz/" target="_blank" rel="noopener noreferrer" className="contact-card">
                   <div className="contact-icon" style={{ background: "rgba(225, 48, 108, 0.1)" }}>
                     <svg viewBox="0 0 24 24" fill="none" stroke="#E1306C" strokeWidth="2" width="26" height="26">

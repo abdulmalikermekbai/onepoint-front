@@ -497,9 +497,32 @@ export default function HomePage() {
                 <h3 style={{ color: "#fff", fontSize: 30, fontWeight: 800, letterSpacing: "-.02em", marginBottom: 12, lineHeight: 1.15 }}>
                   Нужна помощь в выборе ноутбука?
                 </h3>
-                <p style={{ color: "rgba(255,255,255,.6)", fontSize: 15, lineHeight: 1.6 }}>
+                <p style={{ color: "rgba(255,255,255,.6)", fontSize: 15, lineHeight: 1.6, marginBottom: 18 }}>
                   Оставьте свой номер телефона, и наш эксперт перезвонит вам в течение 10 минут для бесплатной консультации.
                 </p>
+                <a
+                  href="https://t.me/onepointkzbot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 8,
+                    padding: "9px 16px",
+                    borderRadius: 100,
+                    background: "rgba(42, 171, 238, 0.16)",
+                    border: "1px solid rgba(42, 171, 238, 0.45)",
+                    color: "#7dd3fc",
+                    fontSize: 13.5,
+                    fontWeight: 600,
+                    textDecoration: "none",
+                  }}
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-2.04 9.617c-.15.698-.551.868-1.116.54l-3.085-2.272-1.488 1.433c-.165.164-.303.302-.62.302l.22-3.148 5.713-5.16c.248-.22-.054-.343-.385-.123L7.24 14.613l-3.037-.95c-.66-.207-.672-.66.138-.977l11.865-4.572c.55-.2 1.032.134.856.955z" />
+                  </svg>
+                  Или подберите ноутбук с нашим ботом @onepointkzbot →
+                </a>
               </div>
               <ConsultationForm />
             </div>

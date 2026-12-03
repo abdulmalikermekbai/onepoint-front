@@ -21,17 +21,26 @@ export default function FloatingWhatsApp() {
         <span className="floating-wa-label">WhatsApp</span>
       </a>
 
-      {/* Floating Call button on bottom right */}
+      {/* Floating Telegram Bot Assistant on bottom right */}
       <a
-        href="tel:+77075511979"
-        className="floating-call-btn"
-        aria-label="Позвонить нам"
+        href="https://t.me/onepointkzbot"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="floating-tg-btn"
+        aria-label="Подобрать ноутбук в Telegram-боте @onepointkzbot"
+        title="Telegram-бот @onepointkzbot — поможет подобрать ноутбук и ответит на все вопросы 24/7"
       >
-        <span className="call-pulse" />
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="24" height="24">
-          <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z" />
-        </svg>
-        <span className="floating-call-label">Позвонить</span>
+        <span className="tg-pulse" />
+        <span className="floating-tg-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-2.04 9.617c-.15.698-.551.868-1.116.54l-3.085-2.272-1.488 1.433c-.165.164-.303.302-.62.302l.22-3.148 5.713-5.16c.248-.22-.054-.343-.385-.123L7.24 14.613l-3.037-.95c-.66-.207-.672-.66.138-.977l11.865-4.572c.55-.2 1.032.134.856.955z" />
+          </svg>
+          <span className="floating-tg-dot" />
+        </span>
+        <span className="floating-tg-label">
+          <span className="floating-tg-title">Подбор в Telegram</span>
+          <span className="floating-tg-sub">Бот-помощник 24/7</span>
+        </span>
       </a>
     </>
   );

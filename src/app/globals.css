@@ -945,8 +945,8 @@ html, body {
   0% { transform: scale(1); opacity: 0.8; }
   100% { transform: scale(1.35); opacity: 0; }
 }
-/* Floating Call Button */
-.floating-call-btn {
+/* Floating Telegram Bot Button */
+.floating-tg-btn {
   position: fixed;
   right: 24px;
   bottom: 28px;
@@ -954,30 +954,60 @@ html, body {
   display: flex;
   align-items: center;
   gap: 10px;
-  background: var(--dark);
+  background: linear-gradient(135deg, #2AABEE 0%, #229ED9 100%);
   color: #ffffff;
-  padding: 12px 18px 12px 14px;
+  padding: 10px 18px 10px 12px;
   border-radius: 100px;
-  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 10px 26px -4px rgba(34, 158, 217, 0.55);
   text-decoration: none;
-  font-weight: 800;
-  font-size: 14px;
-  transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+  transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
   backdrop-filter: blur(8px);
 }
-.floating-call-btn:hover {
+.floating-tg-btn:hover {
   transform: translateY(-3px) scale(1.04);
-  box-shadow: 0 12px 32px -4px rgba(0, 0, 0, 0.7);
-  background: var(--accent);
+  box-shadow: 0 14px 34px -4px rgba(34, 158, 217, 0.75);
+  filter: brightness(1.05);
   color: #ffffff;
 }
-.call-pulse {
+.tg-pulse {
   position: absolute;
   inset: 0;
   border-radius: 100px;
-  border: 2px solid var(--dark);
-  animation: waPulse 2s infinite 1s;
+  border: 2px solid #2AABEE;
+  animation: waPulse 2.2s infinite 1s;
   pointer-events: none;
+}
+.floating-tg-icon-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.floating-tg-dot {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #22c55e;
+  border: 2px solid #229ED9;
+}
+.floating-tg-label {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.floating-tg-title {
+  font-weight: 800;
+  font-size: 13.5px;
+  letter-spacing: -0.01em;
+}
+.floating-tg-sub {
+  font-weight: 500;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.88);
 }
 @media(max-width: 680px) {
   .floating-wa-btn {
@@ -996,7 +1026,7 @@ html, body {
   .floating-wa-label {
     display: none;
   }
-  .floating-call-btn {
+  .floating-tg-btn {
     right: 16px;
     bottom: 20px;
     width: 52px;
@@ -1005,11 +1035,11 @@ html, body {
     justify-content: center;
     border-radius: 50%;
   }
-  .floating-call-btn svg {
-    width: 24px;
-    height: 24px;
+  .floating-tg-btn svg {
+    width: 26px;
+    height: 26px;
   }
-  .floating-call-label {
+  .floating-tg-label {
     display: none;
   }
 }
